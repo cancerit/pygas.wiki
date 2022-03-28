@@ -13,6 +13,8 @@ There are features to enable both fast-rough alignments and slower-robust analys
     1. Attempt fast
     2. Smith-waterman (with low score escapes)
 
+Each query is compared against all targets as an atomic step.
+
 ### Fast matching
 
 You can control this via the `Aligner.match_type` variable:
