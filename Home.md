@@ -50,7 +50,7 @@ Performance is only impacted by the maximum penalty you allow, for example:
 
 - `MI` has the same penalty (3) as `MMM`.  Mappings with 3 mismatches will be allowed while performing alignments but then discarded.
 
-Be aware if you with to allow up to `2 mismatch` or `1 mismatch + 1 b.p. insert` you must specify:
+Be aware if you wish to allow up to `2 mismatch` or `1 mismatch + 1 b.p. insert` you must specify:
 
 ```
 pycroquet ... --rules MM --rules MI
